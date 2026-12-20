@@ -23,6 +23,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={`${manrope.variable} ${inter.variable}`}>
       <head>
+        <meta name="google-site-verification" content="ZN5xX_j7D8_BmUpuL_XIo0hkK9izC1YG5Eu-3Zfgy0Y" />
         <Script
           id="meta-pixel"
           strategy="afterInteractive"
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               fbq('track', 'PageView');
             `,
           }}
+          
         />
         <noscript>
           <img
